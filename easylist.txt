@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202611302204
+! Version: 202611302205
 ! Title: EasyList
-! Last modified: 30 Nov 2026 22:04 UTC
+! Last modified: 30 Nov 2026 22:05 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 53c7ab8143bc4a88d7b47c0128e1fee1efba9d35
+! Commit: 572d9c6e614a8433fe801bb5355ea828d5a61231
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -75632,6 +75632,7 @@ gpro.net##.boxy:has(#blockblockA)
 homedepot.com##.browse-search__pod:has([id^="plp_pod_sponsored"])
 filecrypt.*##.butt1ns :is(button, a):has(> svg):not(form *), :has(> [name="hidden_cnl_id"]) :is(button, a):has(> svg):not(form *), [onclick*="/Link/"], :has(> svg:is(.hghdsp, .hghspd, .hghsdp))
 justwatch.com##.buybox_international_offers_row__header__icons:has([rel="nofollow sponsored noopener"])
+emag.*##.card-item:has(.card-v2-badge-cmp > span.hidden)
 bws.com.au##.card-list-item:has(.productTile.is-Sponsored)
 truecar.com##.card:has([href*="marketplace&sponsored"])
 bloomingdales.com##.carousel-container:has(.header-sponsored-label)
@@ -75720,6 +75721,7 @@ justwatch.com##.offer-container:has(.promotion-row_container)
 pollunit.com##.owl-carousel:has(.carousel-ad)
 nicomanga.com##.owl-stage > .owl-item:has([title="ADS Support"])
 property24.com##.p24_tileContainer:has([src^="/Content/images/Optimized/Icons/icon_tag_tile.svg?"])
+makemytrip.com##.packageDetails > div:has(> .lv3SectionWrapper > [data-testid="holAdtech"])
 gamepadla.com##.panel-container:has(img[src*="/upload/slider/"])
 thefederal.com##.pb-3 > .col-xl-3.col-lg-6.col-md-6:has(> [id^="ad_slot"])
 andronicos.com,haggen.com,randalls.com##.pc-grid-prdItem:has(span[data-qa="prd-itm-spnsrd"])
