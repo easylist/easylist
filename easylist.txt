@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612130423
+! Version: 202612130435
 ! Title: EasyList
-! Last modified: 13 Dec 2026 04:23 UTC
+! Last modified: 13 Dec 2026 04:35 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 502423bda1ba60b7c3a655013c521617faf9ef63
+! Commit: 1dd7d1eee94ae83430c5e6519f6da11ae0d1cc69
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -79205,7 +79205,6 @@ informer.com##div[align="center"][style="margin:10px"]
 yandex.com##div[aria-label="Ad"]
 lifehacker.com##div[aria-label="Products List"]
 videocardz.com##div[aria-label="Shop"]
-copilot.com,copilot.microsoft.com##div[aria-live="polite"][aria-atomic="true"]:has(span[data-ad-part="title"])
 imginn.com##div[class$="-money"]
 tribuna.com##div[class$="_ads-container"]
 azuremagazine.com##div[class$="azoa"]
@@ -79390,6 +79389,7 @@ twitter.com,x.com##div[data-testid="cellInnerDiv"] > div > div[class] > div[clas
 twitter.com,x.com##div[data-testid="cellInnerDiv"] a[aria-label="Follow the action"]
 qwant.com##div[data-testid="heroTiles"]
 qwant.com##div[data-testid="homeTrendsContainer"] a[href^="https://api.qwant.com/v3/r/?u="]
+copilot.com,copilot.microsoft.com##div[data-testid="lastChatMessage"] + div[aria-live="polite"][aria-atomic="true"]
 qwant.com##div[data-testid="pam.container"]
 g2a.com##div[data-testid="placement"]
 lowes.com##div[data-testid="playwright-gam-carousel-banner"]
