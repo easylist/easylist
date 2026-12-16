@@ -2,7 +2,7 @@
 
 To improve web compatibility among various Banking and Financial websites when using an adblocking software. 
 
-Check various banking and financial web compatibilty among the adblockers ABP, uBO and Brave.
+Check various banking and financial web compatibility among the adblockers ABP, uBO and Brave.
 
 - [x] Login and browsing site works, checked with browser/extension.
 - [ ] Unchecked browser/extension, probably works but not confirmed.
