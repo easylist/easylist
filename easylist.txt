@@ -3,7 +3,7 @@
 ! Title: EasyList
 ! Last modified: 17 Dec 2026 10:36 UTC
 ! Expires: 4 days (update frequency)
-! Commit: e5e05324bbd21e5791c80bebbad1335d3a45086d
+! Commit: e006d4e4e9c8756f505bef1a61ff927c4627dde5
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -79805,7 +79805,7 @@ m.youtube.com##lazy-list > ad-slot-renderer
 youtube.com##yt-overlay-product-sticker
 youtube.com##ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer)
 m.youtube.com##ytm-companion-slot[data-content-type] > ytm-companion-ad-renderer
-m.youtube.com##ytm-rich-item-renderer > ad-slot-renderer
+m.youtube.com##ytm-rich-item-renderer:has(> ad-slot-renderer)
 ! 
 youtube.com##.grid.ytd-browse > #primary > .style-scope > .ytd-rich-grid-renderer > .ytd-rich-grid-renderer > .ytd-ad-slot-renderer
 youtube.com##.ytd-rich-item-renderer.style-scope > .ytd-rich-item-renderer > .ytd-ad-slot-renderer.style-scope
