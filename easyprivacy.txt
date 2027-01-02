@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202701021335
+! Version: 202701021338
 ! Title: EasyPrivacy
-! Last modified: 02 Jan 2027 13:35 UTC
+! Last modified: 02 Jan 2027 13:38 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 4c118d8ff72ab46e05696acd4c81d0a1a31b6ee3
+! Commit: 61db633e7494c331b710a52db2c10f711529428e
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -18904,6 +18904,8 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ! *** easylist:easyprivacy/easyprivacy_specific_uBO.txt ***
 ! easyprivacy_specific_uBO.txt
 ! #if (ext_ublock || adguard)
+! https://github.com/easylist/easylist/discussions/26938
+/s.js|$header=x-guploader-uploadid,script,strict3p
 ! https://github.com/AdguardTeam/AdguardFilters/issues/180750
 ||pcoptimizedsettings.com/wp-content/plugins/koko-analytics/$important,redirect=noop.js,script
 ||pcoptimizedsettings.com/wp-content/uploads/breeze/google/gtag.js$important,redirect=noop.js,script
